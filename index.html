@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Head of Marketing @ Polar Analytics, Confidential Brief</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+:root {
+  --black: #0a0a0a;
+  --cream: #fafaf7;
+  --green: #16a34a;
+  --red: #dc2626;
+  --blue: #2563eb;
+  --violet: #7c3aed;
+  --amber: #d97706;
+  --grey: #6b7280;
+  --border: #e6e6e0;
+  --card-bg: #ffffff;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: Inter, -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--cream);
+  color: var(--black);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  font-size: 15px;
+}
+.wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+.page { padding: 48px 0; position: relative; }
+.page + .page { border-top: 1px solid var(--border); }
+
+.logo {
+  font-weight: 800;
+  font-size: 15px;
+  letter-spacing: -0.01em;
+  color: var(--black);
+  margin-bottom: 28px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.logo::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: var(--black);
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+h1 {
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+h2 {
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+h3 {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 8px;
+}
+
+.tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; }
+.pill {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 999px;
+  letter-spacing: 0.01em;
+  display: inline-flex;
+  align-items: center;
+}
+.pill-red { background: #fef2f2; color: var(--red); border: 1px solid #fecaca; }
+.pill-grey { background: #f3f4f6; color: var(--grey); border: 1px solid #e5e7eb; }
+.pill-blue { background: #eff6ff; color: var(--blue); border: 1px solid #bfdbfe; }
+
+.section-label {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--grey);
+  margin-bottom: 12px;
+  margin-top: 32px;
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px;
+}
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 8px;
+}
+.info-card { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
+.info-card .info-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--grey);
+  margin-bottom: 6px;
+}
+.info-card .info-body {
+  font-size: 14px;
+  color: #222222;
+  line-height: 1.5;
+}
+
+.mission {
+  background: #1e3a5f;
+  color: var(--cream);
+  border-radius: 12px;
+  padding: 22px 28px;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  margin: 16px 0 20px;
+}
+
+ul.clean { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+ul.clean li {
+  position: relative;
+  padding-left: 22px;
+  font-size: 14px;
+  color: #1f2937;
+}
+ul.clean li::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 9px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--black);
+}
+ul.clean.green li::before { background: var(--green); }
+ul.clean.red li::before { background: var(--red); }
+
+.channel-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 14px;
+  margin-top: 8px;
+}
+.channel {
+  border-radius: 10px;
+  padding: 18px 20px;
+  border: 1px solid transparent;
+}
+.channel-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 8px;
+}
+.channel-body { font-size: 14px; font-weight: 500; line-height: 1.45; }
+.channel-green { background: #f0fdf4; border-color: #bbf7d0; }
+.channel-green .channel-label { color: var(--green); }
+.channel-amber { background: #fffbeb; border-color: #fde68a; }
+.channel-amber .channel-label { color: var(--amber); }
+.channel-violet { background: #f5f3ff; border-color: #ddd6fe; }
+.channel-violet .channel-label { color: var(--violet); }
+
+.motion-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-top: 8px;
+}
+.motion-row {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px 18px;
+}
+.motion-row .m-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--grey);
+  margin-bottom: 4px;
+}
+.motion-row .m-body { font-size: 14px; color: #1f2937; }
+
+.warning {
+  background: #fffbeb;
+  border-top: 1px solid #fde68a;
+  border-right: 1px solid #fde68a;
+  border-bottom: 1px solid #fde68a;
+  border-left: 4px solid var(--amber);
+  border-radius: 10px;
+  padding: 18px 22px;
+  margin-top: 24px;
+}
+.warning h3 { color: var(--amber); margin-bottom: 14px; }
+
+.flags-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-top: 12px;
+}
+.flag-col h2 { margin-bottom: 4px; }
+.flag-col .flag-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+.flag-dot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; }
+.flag-green .flag-dot { background: var(--green); }
+.flag-green h2 { color: var(--green); }
+.flag-red .flag-dot { background: var(--red); }
+.flag-red h2 { color: var(--red); }
+
+.flag-section { margin-bottom: 14px; }
+.flag-section:last-child { margin-bottom: 0; }
+.flag-section-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--grey);
+  margin-bottom: 10px;
+}
+
+.target-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+.target-row:last-child { margin-bottom: 0; }
+.target-region {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--grey);
+  min-width: 64px;
+  padding-top: 2px;
+}
+.target-names { display: flex; flex-wrap: wrap; gap: 6px; }
+.target-name {
+  font-size: 13px;
+  font-weight: 500;
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 3px 9px;
+  color: #1f2937;
+}
+
+.profiles { display: flex; flex-direction: column; gap: 14px; }
+.profile {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 20px 22px;
+}
+.profile-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+.profile-name {
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+.profile-name a {
+  color: var(--black);
+  text-decoration: none;
+  border-bottom: 2px solid var(--blue);
+  padding-bottom: 1px;
+}
+.profile-name a:hover { color: var(--blue); }
+.li-link {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--blue);
+  text-decoration: none;
+}
+.li-link:hover { text-decoration: underline; }
+.profile-title {
+  font-size: 14px;
+  color: var(--grey);
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+.caveat {
+  margin-top: 16px;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 8px;
+  display: inline-block;
+}
+.caveat-amber { background: #fffbeb; color: var(--amber); border: 1px solid #fde68a; }
+.caveat-blue { background: #eff6ff; color: var(--blue); border: 1px solid #bfdbfe; }
+/* Hide empty caveats and empty list items */
+.caveat:empty { display: none; }
+ul.clean li:empty, ul.clean li:has(> br:only-child) { display: none; }
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  font-size: 11px;
+  color: var(--grey);
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+.footer .f-conf { font-weight: 700; }
+
+@media (max-width: 720px) {
+  h1 { font-size: 30px; }
+  .grid-2, .channel-grid, .motion-grid, .flags-grid { grid-template-columns: 1fr; }
+  .page { padding: 40px 0; }
+}
+
+.resp-category {
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--grey);
+  margin-bottom: 8px;
+  padding-left: 10px;
+  border-left: 2px solid var(--border);
+}
+
+/* ─── Inline editing UX ─── */
+[contenteditable] {
+  outline: none;
+  cursor: text;
+  border-radius: 4px;
+  transition: background 0.15s;
+}
+[contenteditable]:hover {
+  background: rgba(37, 99, 235, 0.05);
+}
+[contenteditable]:focus {
+  background: rgba(37, 99, 235, 0.07);
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.25);
+}
+/* Don't mess up the mission (dark) card */
+.mission [contenteditable]:hover { background: rgba(255,255,255,0.07); }
+.mission [contenteditable]:focus { background: rgba(255,255,255,0.1); box-shadow: 0 0 0 2px rgba(255,255,255,0.3); }
+
+/* Toolbar */
+#toolbar {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--black);
+  color: var(--cream);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 10px 14px;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.18);
+  letter-spacing: 0.01em;
+  z-index: 999;
+}
+#toolbar span { opacity: 0.7; }
+#save-btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 5px 12px;
+  cursor: pointer;
+  letter-spacing: 0.01em;
+  font-family: inherit;
+}
+#save-btn:hover { background: #1d4ed8; }
+</style>
+</head>
+<body>
+
+<div id="toolbar">
+  <span>✏️ Click any text to edit</span>
+  <button id="save-btn" onclick="saveEdits()">↓ Save edited file</button>
+</div>
+
+<script>
+// Save edited HTML as a downloadable file
+function saveEdits() {
+  const html = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+  const blob = new Blob([html], { type: 'text/html' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'polar-brief-edited.html';
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+</script>
+
+<!-- ═══════════════════════════════════════════
+     PAGE 1 — ROLE OVERVIEW
+════════════════════════════════════════════ -->
+<div class="page">
+  <div class="wrap">
+
+    <div class="logo" contenteditable="true">Polar Analytics</div>
+
+    <h1 contenteditable="true">Head of Marketing</h1>
+
+    <div class="tags">
+      <span class="pill pill-red" contenteditable="true">Confidential</span>
+      <span class="pill pill-grey" contenteditable="true">West Coast (NYC preferred)</span>
+      <span class="pill pill-blue" contenteditable="true">Series A</span>
+    </div>
+
+    <div class="section-label" contenteditable="true">Role Overview</div>
+
+    <div class="grid-2">
+      <div class="info-card">
+        <div class="info-label" contenteditable="true">Team</div>
+        <div class="info-body" contenteditable="true">~4 direct reports: Rob / growth (the new hire will decide whether Rob should stay),&nbsp;David / growth, Quentin / GTM engineer, Imran / agency partnerships</div>
+      </div>
+      <div class="info-card">
+        <div class="info-label" contenteditable="true">Budget</div>
+        <div class="info-body" contenteditable="true">$1 to 2M marketing budget across all channels</div>
+      </div>
+      <div class="info-card">
+        <div class="info-label" contenteditable="true">Reports to</div>
+        <div class="info-body" contenteditable="true">David (CEO)</div>
+      </div>
+      <div class="info-card">
+        <div class="info-label" contenteditable="true">Comp</div>
+        <div class="info-body" contenteditable="true">Cash = $175K base + $50K variable (reference based on Rob's current package, TBC based on seniority)<br>Equity = 0.5-1% (4y vest, back-loaded 10/20/30/40).</div>
+      </div>
+    </div>
+
+    <div class="section-label" contenteditable="true">The Role</div>
+
+    <div class="mission" contenteditable="true">
+      Own the full marketing function and reverse-engineer ARR from pipeline to traffic to channel mix. No PLG, 100% marketing-led inbound. You own the number.
+    </div>
+
+    <h2 contenteditable="true">Responsibilities</h2>
+
+    <div style="display:flex; flex-direction:column; gap:14px; margin-top:4px;">
+
+      <div>
+        <div class="resp-category" contenteditable="true">Pipeline &amp; Revenue</div>
+        <ul class="clean">
+          <li contenteditable="true">Own and forecast the marketing pipeline number jointly with Marina (VP Sales)</li>
+          <li contenteditable="true">Own $1 to 2M budget with full accountability for pipeline ROI</li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="resp-category" contenteditable="true">Team</div>
+        <ul class="clean">
+          <li contenteditable="true">Act as a player coach: manage a team of 4 while owning growth channels</li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="resp-category" contenteditable="true">Channels &amp; Growth</div>
+        <ul class="clean">
+          <li contenteditable="true">Double down on top growth channels (see below)</li>
+          <li contenteditable="true">Increase #events and nurture automation</li>
+          <li contenteditable="true">Test and experiment new growth channels with clear ROI to reach</li>
+        </ul>
+      </div>
+
+      <div>
+        <div class="resp-category" contenteditable="true">Content &amp; Narrative</div>
+        <ul class="clean">
+          <li contenteditable="true">Generate though-leadership content (so far, has almost exclusively been handled by David)</li>
+          <li contenteditable="true">Extract product story from founders, test narratives, feed growth channels</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="section-label" contenteditable="true">Channel Priorities</div>
+
+    <div class="channel-grid">
+      <div class="channel channel-green">
+        <div class="channel-label" contenteditable="true">Double Down</div>
+        <div class="channel-body" contenteditable="true">SEO / GEO / paid, content, agency partnerships</div>
+      </div>
+      <div class="channel channel-amber">
+        <div class="channel-label" contenteditable="true">Fix</div>
+        <div class="channel-body" contenteditable="true">Events, lifecycle / nurture</div>
+      </div>
+      <div class="channel channel-violet">
+        <div class="channel-label" contenteditable="true">Pilot</div>
+        <div class="channel-body" contenteditable="true">Social ads, integration partnerships</div>
+      </div>
+    </div>
+
+    <div class="section-label" contenteditable="true">Sales Motion Context</div>
+
+    <div class="motion-grid">
+      <div class="motion-row">
+        <div class="m-label" contenteditable="true">ACV</div>
+        <div class="m-body" contenteditable="true">ACV = $25K:<br>- 10k for SMBs<div><br>- 40-50k for Mid Market / 3 calls to close =&gt;&nbsp;<b>Biggest focus</b><div><b><br></b>- 300k for Enterprise / 4-5 months to close</div></div></div>
+      </div>
+      <div class="motion-row">
+        <div class="m-label" contenteditable="true">Target</div>
+        <div class="m-body" contenteditable="true">Shopify brands (DTC, Amazon, retail)</div>
+      </div>
+      <div class="motion-row">
+        <div class="m-label" contenteditable="true">Motion</div>
+        <div class="m-body" contenteditable="true">100% inbound<br>Sales-assisted (no PLG)</div>
+      </div>
+      <div class="motion-row">
+        <div class="m-label" contenteditable="true">Ownership</div>
+        <div class="m-body" contenteditable="true">This new hire owns pipeline generation<br><br>Marina (VP Sales) owns conversion&nbsp;</div>
+      </div>
+    </div>
+
+    <div class="warning">
+      <h3 contenteditable="true">Why Rob was not the right fit</h3>
+      <ul class="clean">
+        <li contenteditable="true"><b>Hired without due diligence:</b> David got excited over the LinkedIn profile and skipped the interview process. References were weak: couldn't reach the Yotpo CEO, the supplement company was co-founded with his brother who was not even able to do a reference call, and the reference contacts provided didn't seem A players.</li>
+        <li contenteditable="true"><b>Ideas-heavy, execution-light:</b> Full of ideas but can't move fast enough or ship. Gets distracted by side projects; needs David to constantly redirect him.</li>
+        <li contenteditable="true"><b>Can't own the pipeline:</b> David ends up setting goals and doing the analysis himself. Rob doesn't reverse-engineer the funnel independently.</li>
+        <li contenteditable="true"><b>Weak analytically:</b> Can't write SQL queries or pull his own numbers from the warehouse, a hard requirement given Polar's data-first stack.</li>
+        <li contenteditable="true"><b>Fails silently:</b> When pipeline missed in May, Rob blamed sales hygiene (HubSpot not updated) instead of diagnosing the root cause. David found the real issue himself: too many small-company meetings, not enough 50M+ accounts booking demos.</li>
+        <li contenteditable="true"><b>B2B SaaS experience was too thin:</b> One year at Yotpo ABM was not enough. His primary background is D2C (supplement brand at EUR 80M ARR). Selling supplements is not selling software.</li>
+        <li contenteditable="true"><b>Learning for this search:</b> The bar is: verified analytical depth, a concrete pipeline case study, and references that actually pick up.</li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      <span class="f-conf" contenteditable="true">Blitz Recruiting, Confidential</span>
+      <span contenteditable="true">Head of Marketing @ Polar Analytics</span>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     PAGE 2 — CANDIDATE SCREEN
+════════════════════════════════════════════ -->
+<div class="page">
+  <div class="wrap">
+
+    <div class="logo" contenteditable="true">Polar Analytics</div>
+    <div class="section-label" contenteditable="true">Candidate Screen</div>
+    <h1 contenteditable="true">Green and Red Flags</h1>
+
+    <div class="flags-grid">
+
+      <!-- GREEN FLAGS -->
+      <div class="flag-col flag-green">
+        <div class="flag-head">
+          <div class="flag-dot"></div>
+          <h2 contenteditable="true">Green flags</h2>
+        </div>
+
+        <div class="flag-section">
+          <div class="flag-section-label" contenteditable="true">Industry</div>
+          <ul class="clean green">
+            <li contenteditable="true">B2B SaaS background (non-negotiable).</li>
+            <li contenteditable="true">D2C or ecommerce-adjacent experience, ideally in the Shopify environment.</li>
+            <li contenteditable="true">Someone who has worked at some point in marketing agencies (but not as the only experience).</li>
+          </ul>
+        </div>
+
+        <div class="flag-section">
+          <div class="flag-section-label" contenteditable="true">Sales Motion</div>
+          <ul class="clean green">
+            <li contenteditable="true">Experience as a marketer targeting mid-market companies (40k to 50k ACV).</li>
+            <li contenteditable="true">Not someone having exclusively worked for companies with pure PLG or Enterprise sales motions.</li>
+            <li contenteditable="true">Someone who has sold to the same persona as Polar's.</li>
+          </ul>
+        </div>
+
+        <div class="flag-section">
+          <div class="flag-section-label" contenteditable="true">Skillset</div>
+          <ul class="clean green">
+            <li contenteditable="true">Strong major in Growth with a background in PMM / content.</li>
+            <li contenteditable="true">Experience partnering with agencies or integrators.</li>
+            <li contenteditable="true">Has owned a pipeline / marketing funnel number end-to-end.</li>
+            <li contenteditable="true">Able to double down on top growth channels plus test and experiment new ones with clear ROI.</li>
+            <li contenteditable="true">Analytically strong and SQL-literate.</li>
+            <li contenteditable="true">AI-native: builds agents, automates, iterates scientifically.</li>
+          </ul>
+        </div>
+
+        <div class="flag-section">
+          <div class="flag-section-label" contenteditable="true">Mindset</div>
+          <ul class="clean green">
+            <li contenteditable="true">Founder or operator DNA with high agency: self-directed, no hand-holding, bias towards action.</li>
+            <li contenteditable="true">A player-coach: #1 or founding marketing leader who scaled a function, ideally from scratch or from 2 to 5M to 30M ARR.</li>
+            <li contenteditable="true">Opinionated: challenges gut feeling through data (not someone who fails silently).</li>
+            <li contenteditable="true">Values small and agile teams.</li>
+            <li contenteditable="true">Lots of great ideas AND great at shipping, delivering, executing.</li>
+          </ul>
+        </div>
+
+        <div class="flag-section">
+          <div class="flag-section-label" contenteditable="true">Company Size</div>
+          <ul class="clean green">
+            <li contenteditable="true">Led a small team with evidenced playbook (goals, lifecycle, scorecards) and strong impact.</li>
+            <li contenteditable="true">Reported directly to CEO / co-founders.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- RED FLAGS -->
+      <div class="flag-col flag-red">
+        <div class="flag-head">
+          <div class="flag-dot"></div>
+          <h2 contenteditable="true">Red flags</h2>
+        </div>
+
+        <div class="flag-section">
+          <div class="flag-section-label" contenteditable="true">Industry</div>
+          <ul class="clean red">
+            <li contenteditable="true">No ecommerce or B2B SaaS context.</li>
+            <li contenteditable="true">Someone who has worked exclusively in marketing agencies.</li>
+          </ul>
+        </div>
+
+        <div class="flag-section">
+          <div class="flag-section-label" contenteditable="true">Sales Motion</div>
+          <ul class="clean red">
+            <li contenteditable="true">Exclusively worked for companies with pure PLG or Enterprise sales motions.</li>
+          </ul>
+        </div>
+
+        <div class="flag-section">
+          <div class="flag-section-label" contenteditable="true">Skillset</div>
+          <ul class="clean red">
+            <li contenteditable="true">Weak analytically, cannot reverse-engineer a funnel or own a number.</li>
+            <li contenteditable="true">Brand / events / community focus without pipeline ownership experience.</li>
+          </ul>
+        </div>
+
+        <div class="flag-section">
+          <div class="flag-section-label" contenteditable="true">Mindset</div>
+          <ul class="clean red">
+            <li contenteditable="true">Ideas-heavy, execution-light (fails silently).</li>
+            <li contenteditable="true">Requires heavy management or goal-setting from above.</li>
+          </ul>
+        </div>
+
+        <div class="flag-section">
+          <div class="flag-section-label" contenteditable="true">Company Size</div>
+          <ul class="clean red">
+            <li contenteditable="true">Big corp background: used to large teams, large budgets, slow execution.</li>
+            <li contenteditable="true">VP / C-level profile, too senior, wrong motion.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div><!-- /flags-grid -->
+
+    <div class="footer">
+      <span class="f-conf" contenteditable="true">Blitz Recruiting, Confidential</span>
+      <span contenteditable="true">Head of Marketing @ Polar Analytics</span>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     PAGE 3 — ARCHETYPE 1
+════════════════════════════════════════════ -->
+<div class="page">
+  <div class="wrap">
+
+    <div class="logo" contenteditable="true">Polar Analytics</div>
+    <div class="section-label" contenteditable="true">Archetype 1</div>
+    <h2 contenteditable="true">The Shopify Ecosystem Insider</h2>
+    <p style="font-size:15px; color:#374151; line-height:1.6; margin-bottom:28px; max-width:680px;" contenteditable="true">A growth or marketing leader who has operated inside the Shopify SaaS ecosystem (commerce tech, merchant tools, or adjacent B2B SaaS). Understands the Polar buyer, the competitive landscape, and the agency / integrator channel from day one. Lowest ramp time, strongest domain credibility with prospects and partners.</p>
+
+    <div class="card" style="margin-bottom:28px;">
+      <div style="display:flex; flex-direction:column; gap:14px;">
+        <div class="target-row">
+          <div class="target-region" contenteditable="true">US</div>
+          <div class="target-names">
+            <span class="target-name" contenteditable="true">Triple Whale</span>
+            <span class="target-name" contenteditable="true">Northbeam</span>
+            <span class="target-name" contenteditable="true">Klaviyo</span>
+            <span class="target-name" contenteditable="true">Attentive</span>
+            <span class="target-name" contenteditable="true">Postscript</span>
+            <span class="target-name" contenteditable="true">Yotpo</span>
+            <span class="target-name" contenteditable="true">Recharge</span>
+            <span class="target-name" contenteditable="true">Loop Returns</span>
+            <span class="target-name" contenteditable="true">Okendo</span>
+          </div>
+        </div>
+        <div class="target-row">
+          <div class="target-region" contenteditable="true">Europe</div>
+          <div class="target-names">
+            <span class="target-name" contenteditable="true">Omnisend</span>
+            <span class="target-name" contenteditable="true">LoyaltyLion</span>
+            <span class="target-name" contenteditable="true">Nosto</span>
+            <span class="target-name" contenteditable="true">Tidio</span>
+            <span class="target-name" contenteditable="true">Channable</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="profiles">
+
+      <div class="profile">
+        <div class="profile-head">
+          <div class="profile-name">
+            <a href="https://www.linkedin.com/in/chloe-pascal-70b60925/" target="_blank" contenteditable="false">Chloe Pascal</a>
+          </div>
+          <a class="li-link" href="https://www.linkedin.com/in/chloe-pascal-70b60925/" target="_blank">LinkedIn →</a>
+        </div>
+        <div class="profile-title" contenteditable="true">Global Head of Marketing, Nosto</div>
+        <ul class="clean">
+          <li contenteditable="true">Joined Nosto as employee #109, stayed 7 years through strong growth trajectory.</li>
+          <li contenteditable="true">Podcast host: content and thought leadership is clearly a core strength.</li>
+          <li contenteditable="true">Built brand, demand gen, and product marketing from scratch; supported 3 M&amp;As.</li>
+          <li contenteditable="true">NYC-based.</li>
+        </ul>
+        <div class="caveat caveat-amber" contenteditable="true"></div>
+      </div>
+
+      <div class="profile">
+        <div class="profile-head">
+          <div class="profile-name">
+            <a href="https://www.linkedin.com/in/zach-sherrod-724a88188/" target="_blank" contenteditable="false">Zach Sherrod</a>
+          </div>
+          <a class="li-link" href="https://www.linkedin.com/in/zach-sherrod-724a88188/" target="_blank">LinkedIn →</a>
+        </div>
+        <div class="profile-title" contenteditable="true">Growth and Partnerships, Northbeam</div>
+        <ul class="clean">
+          <li contenteditable="true">Joined Northbeam as employee #48 post Series A.</li>
+          <li contenteditable="true">Specialized in Growth and Partnerships, on point for Polar's agency channel needs.</li>
+          <li contenteditable="true">Background in D2C + GTM as BDR manager (must understands full revenue funnel).</li>
+        </ul>
+        <div class="caveat caveat-blue" contenteditable="true">Based in SF, relocation to discuss.</div>
+      </div>
+
+      <div class="profile">
+        <div class="profile-head">
+          <div class="profile-name">
+            <a href="https://www.linkedin.com/in/bryanbumgardner/" target="_blank" contenteditable="false">Bryan Bumgardner</a>
+          </div>
+          <a class="li-link" href="https://www.linkedin.com/in/bryanbumgardner/" target="_blank">LinkedIn →</a>
+        </div>
+        <div class="profile-title" contenteditable="true">Sr. Director Growth Marketing, Northbeam</div>
+        <ul class="clean">
+          <li contenteditable="true">Joined Northbeam as employee #35 -&gt; founding tactical marketing hire.</li>
+          <li contenteditable="true">Built all marketing from scratch (revops, paid, brand, GTM engineering).</li>
+          <li contenteditable="true">Data scientist background, SQL-native, owns GTM engineering (relevant to Polar's data stack).</li>
+          <li contenteditable="true">Author of "The Media Buyer" newsletter (105K subscribers) -&gt; may be the thought leader Polar needs</li>
+          <li contenteditable="true">Fractional CMO experience for brands.</li>
+          <li contenteditable="true">NYC-based.</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer">
+      <span class="f-conf" contenteditable="true">Blitz Recruiting, Confidential</span>
+      <span contenteditable="true">Head of Marketing @ Polar Analytics</span>
+    </div>
+
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     PAGE 4 — ARCHETYPE 2
+════════════════════════════════════════════ -->
+<div class="page">
+  <div class="wrap">
+
+    <div class="logo" contenteditable="true">Polar Analytics</div>
+    <div class="section-label" contenteditable="true">Archetype 2</div>
+    <h2 contenteditable="true">The Founding Marketer</h2>
+    <p style="font-size:15px; color:#374151; line-height:1.6; margin-bottom:28px; max-width:680px;" contenteditable="true">Someone who built marketing from scratch at a B2B SaaS startup, ideally between $5M and $30M ARR. Has owned every part of the funnel with limited resources, no inherited playbook, and direct accountability to revenue. Must show a B2B sales-assisted motion (not purely PLG or D2C).</p>
+
+    <div class="card" style="margin-bottom:28px;">
+      <div style="display:flex; flex-direction:column; gap:14px;">
+        <div class="target-row">
+          <div class="target-region" contenteditable="true">US</div>
+          <div class="target-names">
+            <span class="target-name" contenteditable="true">Amplitude</span>
+            <span class="target-name" contenteditable="true">Mixpanel</span>
+            <span class="target-name" contenteditable="true">Heap</span>
+            <span class="target-name" contenteditable="true">Metabase</span>
+            <span class="target-name" contenteditable="true">Hightouch</span>
+            <span class="target-name" contenteditable="true">Census</span>
+            <span class="target-name" contenteditable="true">dbt Labs</span>
+            <span class="target-name" contenteditable="true">Fivetran</span>
+            <span class="target-name" contenteditable="true">Chargebee</span>
+            <span class="target-name" contenteditable="true">ChartMogul</span>
+            <span class="target-name" contenteditable="true">Paddle / ProfitWell</span>
+            <span class="target-name" contenteditable="true">RevenueCat</span>
+          </div>
+        </div>
+        <div class="target-row">
+          <div class="target-region" contenteditable="true">Europe</div>
+          <div class="target-names">
+            <span class="target-name" contenteditable="true">Aircall</span>
+            <span class="target-name" contenteditable="true">Spendesk</span>
+            <span class="target-name" contenteditable="true">Pennylane</span>
+            <span class="target-name" contenteditable="true">Qonto</span>
+            <span class="target-name" contenteditable="true">Alan</span>
+            <span class="target-name" contenteditable="true">Contentsquare</span>
+            <span class="target-name" contenteditable="true">Personio</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="profiles">
+
+      <div class="profile">
+        <div class="profile-head">
+          <div class="profile-name">
+            <a href="https://www.linkedin.com/in/meganneelymiller/" target="_blank" contenteditable="false">Megan Miller</a>
+          </div>
+          <a class="li-link" href="https://www.linkedin.com/in/meganneelymiller/" target="_blank">LinkedIn →</a>
+        </div>
+        <div class="profile-title" contenteditable="true">VP Revenue Marketing, Attentive</div>
+        <ul class="clean">
+          <li contenteditable="true">Joined Attentive post Series A (employee #90).</li>
+          <li contenteditable="true">Built demand gen function from scratch, saw 7.5 years of impressive growth trajectory.</li>
+          <li contenteditable="true">Owned $38M ARR AI product line GTM, full funnel from pipeline gen to retention.</li>
+          <li contenteditable="true">Strong partnerships background.</li>
+        </ul>
+        <div class="caveat caveat-amber" contenteditable="true">Based in Texas. VP-level seniority to assess carefully.</div>
+      </div>
+
+      <div class="profile">
+        <div class="profile-head">
+          <div class="profile-name">
+            <a href="https://www.linkedin.com/in/alexanderroed/" target="_blank" contenteditable="false">Alex Roed</a>
+          </div>
+          <a class="li-link" href="https://www.linkedin.com/in/alexanderroed/" target="_blank">LinkedIn →</a>
+        </div>
+        <div class="profile-title" contenteditable="true">Head of Growth, Hightouch</div>
+        <ul class="clean">
+          <li contenteditable="true">Joined Hightouch as employee #80 (reverse ETL, warehouse-native, highly relevant to Polar's data stack positioning).</li>
+          <li contenteditable="true">Built marketing from growth, field, and content.</li>
+          <li contenteditable="true">Charlotte-based.</li>
+        </ul>
+        <div class="caveat caveat-blue" contenteditable="true">Back-channel reference available via Mos cofounders (I personally know the CTO).</div>
+      </div>
+
+      <div class="profile">
+        <div class="profile-head">
+          <div class="profile-name">
+            <a href="http://linkedin.com/in/adwarnick/" target="_blank" contenteditable="false">Addie Warnick</a>
+          </div>
+          <a class="li-link" href="http://linkedin.com/in/adwarnick/" target="_blank">LinkedIn →</a>
+        </div>
+        <div class="profile-title" contenteditable="true">#1 Marketer, Rentable (now MavenAI)</div>
+        <ul class="clean">
+          <li contenteditable="true">Joined Rentable as #1 marketer; saw scale from $8M to $50M ARR.</li>
+          <li contenteditable="true">Built the company demand gen engine from scratch.</li>
+          <li contenteditable="true">Launched two B2B SaaS products, including MavenAI which scaled from $1M to $10M ARR in 12 months.</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer">
+      <span class="f-conf" contenteditable="true">Blitz Recruiting, Confidential</span>
+      <span contenteditable="true">Head of Marketing @ Polar Analytics</span>
+    </div>
+
+  </div>
+</div>
+
+
+
+</body></html>
